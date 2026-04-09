@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>WebSocket Chat Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>💬 WebSocket Chat Pro</h2>
+
+  <input id="url" value="ws://localhost:8080">
+
+  <div class="buttons">
+    <button onclick="conectar()">Conectar</button>
+    <button onclick="desconectar()">Desconectar</button>
+  </div>
+
+  <p id="estado">🔴 Desconectado</p>
+
+  <div class="input-area">
+    <input id="mensaje" placeholder="Escribe un mensaje...">
+    <button onclick="enviar()">Enviar</button>
+  </div>
+
+  <h3>Mensajes</h3>
+  <div id="chat"></div>
+
+  <p>📤 Enviados: <span id="env">0</span> | 📥 Recibidos: <span id="rec">0</span></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
